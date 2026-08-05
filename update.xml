@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
   <app appid='hmcdibnmflgcjkmecphhcijmonneedkn'>
-    <updatecheck codebase='https://raw.githubusercontent.com/gasadmin-hs/shortsummary_chapi/main/shortsummary_v10.crx' version='1.0' />
+    <updatecheck codebase='https://raw.githubusercontent.com/gasadmin-hs/medical-info_chapi/main/medical-info_v10.crx' version='1.0' />
   </app>
 </gupdate>
