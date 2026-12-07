@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "診療情報提供書・文案作成",
+  "version": "1.0",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://udify.app/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://udify.app/chat/eocluQ8ybd9IQtnd"],
+      "js": ["content.js"]
+    }
+  ]
+}
